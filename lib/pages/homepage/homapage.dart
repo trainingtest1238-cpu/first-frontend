@@ -350,7 +350,8 @@ class Homapage extends GetView<HomeController> {
                                       MainAxisAlignment.spaceBetween,
                                   children: [
                                     Text(
-                                      item['productPrice'].toString(),
+                                      item['productPrice'].toString() +
+                                          " add git",
                                       textDirection: isArabic
                                           ? TextDirection.rtl
                                           : TextDirection.ltr,
